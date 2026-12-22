@@ -15,10 +15,9 @@ During the last few days of the year, I hope the slower pace will allow you time
 
 I have typically shared a Christmas song in these posts, so I will do so again, though this year's selection is a bit of a different take on a classic. I hope this song turns your eyes and your heart upward, "for there is no other name under heaven that has been given among men by which we must be saved." -- https://www.biblegateway.com/passage/?search=acts%204%3A12&version=NASB1995[Acts 4:12].
 
-++++
-<br>
-{#include partials/youtube-video.html videoId='Ct1pM6pb9VA' thumbnail='skillet.png' /}
-++++
+Merry Christmas!
+
+{#include partials/youtube-video.html videoId='Ct1pM6pb9VA' thumbnail='skillet.png' float='right' /}
 
 [quote]
 ....
@@ -42,6 +41,7 @@ in one the hearts of all mankind.
 Bid all our sad divisions cease
 and be yourself our King of Peace.
 
-Rejoice! Rejoice! Immanuel
-shall come to you, O Israel.
+Rejoice!
+Rejoice!
+Immanuel shall come to you, O Israel.
 ....

@@ -1,0 +1,22 @@
+{@java.lang.String videoId}
+{@java.lang.String thumbnail=''}
+{@java.lang.String float=''}
+
+++++
+<br>
+<div style="{#if float}float: {float}; clear: {float}; {/if}width: 560px; max-width: 100%">
+    <button type="button" aria-label="Play YouTube video"
+            style="position: relative; display: grid; place-items: center; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 0; background: #111; cursor: pointer"
+            onclick="const player = this.nextElementSibling.content.firstElementChild; this.replaceWith(player); player.focus();">
+        <img src="{#if thumbnail}{thumbnail}{#else}https://i.ytimg.com/vi/{videoId}/mqdefault.jpg{/if}"
+             alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
+        <span aria-hidden="true" style="position: relative; display: grid; place-items: center; width: 68px; height: 48px; border-radius: 12px; background: #c00; color: #fff; font: 26px/1 sans-serif">&#9654;</span>
+    </button>
+    <template>
+        <iframe width="560" height="315" style="display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0"
+                src="https://www.youtube.com/embed/{videoId}?autoplay=1"
+                title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </template>
+</div>
+++++
