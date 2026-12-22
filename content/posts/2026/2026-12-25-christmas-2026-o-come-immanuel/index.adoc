@@ -1,0 +1,47 @@
+---
+title: Christmas 2026 - O come, o come, Immanuel
+date: 2026-12-25
+tags: [Personal]
+type: post
+link: /:year/:slug
+status: published
+---
+
+:qute:
+
+Another year has come and gone, and Christmas is once again upon us. My hope and prayer is that 2026 has been as good for you https://www.biblegateway.com/passage/?search=james%201%3A17&version=NASB1995[as it was for me], and that 2027 will be full of blessings and success.
+
+During the last few days of the year, I hope the slower pace will allow you time to reflect on what the Christmas holiday celebrates: the birth of a savior, God's own son, who has come to redeem creation.
+
+I have typically shared a Christmas song in these posts, so I will do so again, though this year's selection is a bit of a different take on a classic. I hope this song turns your eyes and your heart upward, "for there is no other name under heaven that has been given among men by which we must be saved." -- https://www.biblegateway.com/passage/?search=acts%204%3A12&version=NASB1995[Acts 4:12].
+
+++++
+<br>
+{#include partials/youtube-video.html videoId='Ct1pM6pb9VA' thumbnail='skillet.png' /}
+++++
+
+[quote]
+....
+O come, O come, Immanuel,
+and ransom captive Israel
+that mourns in lonely exile here
+until the Son of God appear.
+
+O come, O Branch of Jesse's stem,
+unto your own and rescue them!
+From depths of hell your people save,
+and give them victory o'er the grave.
+
+O come, O Bright and Morning Star,
+and bring us comfort from afar!
+Dispel the shadows of the night
+and turn our darkness into light.
+
+O come, O King of nations, bind
+in one the hearts of all mankind.
+Bid all our sad divisions cease
+and be yourself our King of Peace.
+
+Rejoice! Rejoice! Immanuel
+shall come to you, O Israel.
+....

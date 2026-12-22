@@ -4,6 +4,9 @@ on:
   push:
     branches: [ master ]   # Switch to the branch which should be deployed to GitHub Pages
   workflow_dispatch:
+  schedule:
+    - cron: '0 6 * * *'
+      timezone: America/Chicago
 
 jobs:
   build:
